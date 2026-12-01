@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAEC Lectura - Caldo de Pollo para el Alma</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- CAPA DE ENFOQUE GRIS OSCURO PARA EL MODO FOCUS -->
+    <div id="focus-overlay" class="focus-overlay"></div>
+
+    <!-- CABECERA PRINCIPAL -->
+    <header class="main-header">
+        <div class="header-content">
+            <span class="badge-header">PROYECTO PAEC • FOMENTO A LA LECTURA</span>
+            <h1>Caldo de Pollo para el Alma</h1>
+            <p>89 historias para abrir el corazón y sanar el espíritu (Jack Canfield y Mark Victor Hansen). Explora los pilares emocionales de la obra mediante pestañas interactivas, arma tu botiquín espiritual y reflexiona.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- 1. SECCIÓN DE PESTAÑAS INTERACTIVAS (EJES TEMÁTICOS DEL LIBRO) -->
+        <section class="pestanas-seccion">
+            <h2>Pestañas Interactivas: Pilares de la Obra y Reflexión</h2>
+            <p class="instruccion-pestanas">Haz clic en cada pestaña para desplegar el resumen temático con su respectiva imagen lateral.</p>
+
+            <!-- Botones de Pestañas -->
+            <div class="tabs-buttons-container">
+                <button class="tab-btn activo" data-tab="tab-1">Sobre el Amor y la Familia</button>
+                <button class="tab-btn" data-tab="tab-2">Autoestima y Aprendizaje</button>
+                <button class="tab-btn" data-tab="tab-3">Sueños y Superación</button>
+            </div>
+
+            <!-- Contenido de las Pestañas -->
+            <div class="tabs-content-container">
+                
+                <!-- Pestaña 1 -->
+                <div class="tab-pane activo" id="tab-1">
+                    <div class="tab-grid-row">
+                        <div class="tab-img-box">
+                            <img src="img1.jpg" alt="Sobre el Amor y Ser Padres">
+                        </div>
+                        <div class="tab-text-box">
+                            <span class="badge-tipo pink">Capítulos 1 y 3</span>
+                            <h3>El Poder Transformador del Amor y la Crianza</h3>
+                            <p>A través de relatos como <em>"El juez abrazador"</em> y <em>"Los niños aprenden lo que viven"</em>, la obra demuestra que el afecto genuino, la empatía y el ejemplo cotidiano son las fuerzas más poderosas para sanar heridas. Un simple gesto amable, una sonrisa o decir "te quiero" a tiempo puede salvar vidas y formar seres humanos seguros, compasivos y resilientes[cite: 6, 15, 30, 39].</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pestaña 2 -->
+                <div class="tab-pane" id="tab-2">
+                    <div class="tab-grid-row">
+                        <div class="tab-img-box">
+                            <img src="img2.jpg" alt="Autoestima y Aprendizaje">
+                        </div>
+                        <div class="tab-text-box">
+                            <span class="badge-tipo yellow">Capítulos 2 y 4</span>
+                            <h3>Descubrir Nuestra Esencia de Oro</h3>
+                            <p>Inspirado en relatos como <em>"El Buda de oro"</em> y <em>"Todas las cosas buenas"</em>, este eje invita a retirar las capas de miedo e inseguridad que ocultan nuestro verdadero valor[cite: 25, 26, 41]. En el ámbito educativo, resalta que enseñar va más allá de transmitir datos: consiste en reconocer la individualidad de cada estudiante, fomentar su creatividad y recordarles que cada persona es única y valiosa[cite: 41, 43, 46].</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pestaña 3 -->
+                <div class="tab-pane" id="tab-3">
+                    <div class="tab-grid-row">
+                        <div class="tab-img-box">
+                            <img src="img3.jpg" alt="Vive tu Sueño y Salvando Obstáculos">
+                        </div>
+                        <div class="tab-text-box">
+                            <span class="badge-tipo green">Capítulos 5, 6 y 7</span>
+                            <h3>Perseverancia Ante la Adversidad</h3>
+                            <p>Mediante historias como <em>"Entierro del 'no puedo'"</em>, <em>"Abraham Lincoln no desistió"</em> y <em>"El toque de la mano del maestro"</em>, el libro enseña que los fracasos son solo contratiempos momentáneos[cite: 48, 80, 85, 102]. Aunque no siempre podemos controlar las circunstancias difíciles, siempre conservamos la libertad de elegir nuestra actitud, actuar con determinación y vivir el presente con plenitud[cite: 19, 77, 92].</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 2. DINÁMICA: ARMA TU BOTIQUÍN DEL ALMA -->
+        <section class="seccion-juego">
+            <h2>Arma tu Botiquín para el Alma: Ingredientes de Lectura</h2>
+            <p class="instruccion">Arrastra las fichas de los valores esenciales de la lectura para integrarlos en tu espacio de reflexión PAEC. Al completar las 4 fichas, se revelará el mensaje final del libro.</p>
+            
+            <div class="juego-grid-layout">
+                
+                <div class="deck-drag-area" id="deck-drag-area">
+                    <div class="mazo-amplio-container" id="mazo-amplio">
+                        
+                        <div class="ficha-amplia" draggable="true" id="ficha-amor" data-titulo="La Fuerza del Amor Incondicional" data-tipo="Ingrediente 1 • Empatía" data-desc="Inspirado en 'Una por una' y 'Un simple gesto': pequeñas acciones de bondad diaria generan reacciones en cadena que transforman nuestro entorno y salvan corazones[cite: 10, 14]." data-img="img4.jpg">
+                            <div class="ficha-content-flex">
+                                <img src="img4.jpg" alt="Amor Incondicional">
+                                <div>
+                                    <h3>Amor y Empatía</h3>
+                                    <p>Arrastra para inspeccionar...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="ficha-amplia" draggable="true" id="ficha-autoestima" data-titulo="Mi Declaración de Autoestima" data-tipo="Ingrediente 2 • Identidad" data-desc="Inspirado en Virginia Satir y 'El Buda de oro': aceptar quiénes somos, reconocer nuestras virtudes y amarnos sin condiciones para poder brindar lo mejor a los demás[cite: 26, 27, 28]." data-img="img5.jpg">
+                            <div class="ficha-content-flex">
+                                <img src="img5.jpg" alt="Autoestima">
+                                <div>
+                                    <h3>Autoestima Sana</h3>
+                                    <p>Arrastra para inspeccionar...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="ficha-amplia" draggable="true" id="ficha-suenos" data-titulo="El Entierro del 'No Puedo'" data-tipo="Ingrediente 3 • Determinación" data-desc="Inspirado en 'La libreta de objetivos de Glenna' y 'La historia del 333': sustituir las excusas por acción enfocada, visualizando metas claras sin miedo al rechazo[cite: 48, 50, 60]." data-img="img6.jpg">
+                            <div class="ficha-content-flex">
+                                <img src="img6.jpg" alt="Vive tu Sueño">
+                                <div>
+                                    <h3>Vive tu Sueño</h3>
+                                    <p>Arrastra para inspeccionar...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="ficha-amplia" draggable="true" id="ficha-resiliencia" data-titulo="Salvando Obstáculos con Fe" data-tipo="Ingrediente 4 • Resiliencia" data-desc="Inspirado en Viktor Frankl y 'Sí, tú puedes': convertir cada tropiezo en un aprendizaje, recordando que nuestra actitud define nuestro destino ante cualquier crisis[cite: 77, 89]." data-img="img7.jpg">
+                            <div class="ficha-content-flex">
+                                <img src="img7.jpg" alt="Resiliencia">
+                                <div>
+                                    <h3>Resiliencia Activa</h3>
+                                    <p>Arrastra para inspeccionar...</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="panel-consultadas-box">
+                    <div class="consultadas-header">
+                        <h3>Tu Reflexión PAEC</h3>
+                        <button id="btn-revolver" class="btn-revolver">Reiniciar Lectura</button>
+                    </div>
+                    <div class="consultadas-list" id="consultadas-list">
+                        <p class="placeholder-vacio">Aún no hay ingredientes en tu reflexión. Arrastra una ficha del mazo izquierdo.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CONTENEDOR DE LA REFLEXIÓN TERMINADA -->
+            <div id="ofrenda-terminada-box" class="ofrenda-terminada-box" style="display: none; margin-top: 25px; background-color: #2D2339; padding: 25px; border-radius: 20px; border: 3px solid #FFB703; text-align: center;">
+                <h3 style="color: #FFB703; margin-bottom: 10px;">¡Felicitaciones! Has completado los ingredientes del Alma</h3>
+                <p style="color: #E2C6FF; font-size: 0.95rem; margin-bottom: 15px;">"Si hay luz en el alma habrá belleza en la persona; si hay belleza en la persona habrá armonía en la casa..." — Proverbio chino (Introducción del libro)[cite: 1].</p>
+                <div style="max-width: 450px; margin: 0 auto; border-radius: 16px; overflow: hidden; border: 3px solid #F72585;">
+                    <img src="img8.jpg" alt="Reflexión Final Caldo de Pollo" style="width: 100%; height: 250px; object-fit: cover;">
+                </div>
+            </div>
+
+            <div id="feedback-juego" class="feedback-juego"></div>
+        </section>
+
+        <!-- GALERÍA VIVA: RELATOS EMBLEMÁTICOS -->
+        <section class="galeria-animales-seccion">
+            <h2>Galería Viva: Relatos Emblemáticos del Libro</h2>
+            <p class="instruccion-galeria">Haz clic en cualquier tarjeta para abrir el modo de enfoque gigante y leer la enseñanza de cada historia.</p>
+            
+            <div class="galeria-grid" id="galeria-viva">
+                
+                <div class="tarjeta-viva trigger-modal" data-titulo="Una por Una (Estrellas de Mar)" data-tipo="Sobre el Amor" data-desc="Un hombre devuelve al océano estrellas de mar varadas en la playa. Aunque son miles y parece imposible salvarlas todas, cada estrella rescatada marca la diferencia absoluta para esa vida[cite: 10]." data-img="img9.jpg">
+                    <div class="card-inner-box">
+                        <div class="card-image-layer">
+                            <img src="img9.jpg" alt="Estrellas de mar">
+                        </div>
+                        <div class="card-info-layer">
+                            <span class="badge-tipo">Sobre el Amor</span>
+                            <h3>Una por Una</h3>
+                            <p><strong>Enseñanza:</strong> Toda acción solidaria importa[cite: 10].</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjeta-viva trigger-modal" data-titulo="El Buda de Oro" data-tipo="Amor Propio" data-desc="Una estatua cubierta de arcilla durante siglos para protegerla resultó ser de oro macizo. Así somos los humanos: debemos romper nuestra coraza de miedo para descubrir nuestra esencia brillante[cite: 25, 26]." data-img="img10.jpg">
+                    <div class="card-inner-box">
+                        <div class="card-image-layer">
+                            <img src="img10.jpg" alt="El Buda de Oro">
+                        </div>
+                        <div class="card-info-layer">
+                            <span class="badge-tipo">Autoestima</span>
+                            <h3>El Buda de Oro</h3>
+                            <p><strong>Enseñanza:</strong> Tu verdadero valor está en tu interior[cite: 26].</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjeta-viva trigger-modal" data-titulo="La Escuela de Animales" data-tipo="Aprendizaje" data-desc="Fábula sobre un sistema escolar que obliga a patos, conejos, ardillas y águilas a cursar las mismas materias sin respetar sus talentos naturales, generando frustración en lugar de potenciar sus dones[cite: 34]." data-img="img11.jpg">
+                    <div class="card-inner-box">
+                        <div class="card-image-layer">
+                            <img src="img11.jpg" alt="La Escuela de Animales">
+                        </div>
+                        <div class="card-info-layer">
+                            <span class="badge-tipo">Aprendizaje</span>
+                            <h3>La Escuela de Animales</h3>
+                            <p><strong>Enseñanza:</strong> Respeta y potencia tus talentos únicos[cite: 34].</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tarjeta-viva trigger-modal" data-titulo="El Toque de la Mano del Maestro" data-tipo="Sabiduría Ecléctica" data-desc="Un viejo violín polvoriento apenas alcanzaba tres dólares en una subasta, hasta que un músico maestro lo afinó y tocó una melodía celestial, elevando su valor a miles de dólares[cite: 102]." data-img="img12.jpg">
+                    <div class="card-inner-box">
+                        <div class="card-image-layer">
+                            <img src="img12.jpg" alt="El Violín del Maestro">
+                        </div>
+                        <div class="card-info-layer">
+                            <span class="badge-tipo">Sabiduría</span>
+                            <h3>La Mano del Maestro</h3>
+                            <p><strong>Enseñanza:</strong> Nunca subestimes el potencial de un alma[cite: 102].</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. SOPA DE LETRAS INTERACTIVA PAEC -->
+        <section class="sopa-letras-seccion">
+            <div class="sopa-header">
+                <div>
+                    <h2>Sopa de Letras Interactiva: Valores del Alma</h2>
+                    <p class="instruccion-sopa">Arrastra el cursor (o el dedo) sobre las letras en línea recta para subrayar y encontrar las 4 palabras clave de la lectura.</p>
+                </div>
+                <div class="sopa-stats">
+                    <span class="sopa-counter" id="sopa-counter">0 / 4 Encontradas</span>
+                    <button id="btn-nueva-sopa" class="btn-revolver">Nueva Sopa</button>
+                </div>
+            </div>
+
+            <div class="sopa-layout">
+                <div class="sopa-board-wrapper">
+                    <div id="sopa-grid" class="sopa-grid"></div>
+                    <svg id="sopa-svg" class="sopa-svg"></svg>
+                </div>
+
+                <div class="sopa-words-panel">
+                    <h3>Palabras a Buscar (Máx. 4)</h3>
+                    <div id="sopa-word-list" class="sopa-word-list"></div>
+                    <div id="sopa-win-banner" class="sopa-win-banner">
+                        <h4>¡Excelente trabajo de lectura!</h4>
+                        <p>Has encontrado los 4 valores esenciales de <em>Caldo de Pollo para el Alma</em>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- VENTANA MODAL DE ENFOQUE CENTRAL -->
+    <div id="card-focus-modal" class="card-focus-modal">
+        <div class="focus-card-box">
+            <button id="btn-cerrar-focus" class="btn-cerrar-focus">&times; Cerrar [X]</button>
+            <div class="focus-grid">
+                <div class="focus-img-wrap">
+                    <img id="focus-modal-img" src="" alt="Imagen Ampliada">
+                </div>
+                <div class="focus-info-wrap">
+                    <span id="focus-modal-badge" class="badge-tipo">Tipo</span>
+                    <h2 id="focus-modal-titulo">Título</h2>
+                    <p id="focus-modal-desc">Descripción detallada...</p>
+                    <div class="focus-specs">
+                        <strong>Lectura PAEC:</strong> Reflexión compartida de <em>Caldo de Pollo para el Alma</em>[cite: 1, 3].
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPT DE INTERACCIÓN -->
+    <script src="script.js"></script>
+</body>
+</html>
